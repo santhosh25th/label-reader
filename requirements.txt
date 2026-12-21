@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cu132
+--extra-index-url https://www.paddlepaddle.org.cn/packages/stable/cpu/
+torch==2.16.0
+torchvision
+ultralytics
+paddlepaddle==3.2.0
+paddleocr
+streamlit

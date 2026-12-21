@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+dataset/
+uploads/
+*.db
+*.csv
+*.jpg
+*.jpeg
+*.png
+yolo26n.pt
+data.yaml
+app_basic.py
