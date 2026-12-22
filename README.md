@@ -27,7 +27,7 @@ flowchart LR
 ```
 
 ## Features
-- Custom-trained label detector
+- Fine-tuned label detector (pretrained YOLO26n)
 - Editable OCR text before saving
 - Serial number and equipment ID extraction
 - Search, delete and CSV export of records
@@ -37,7 +37,7 @@ flowchart LR
 |---|---|---|---|
 | 0.99 | 1.00 | 1.00 | 0.85 |
 
-Trained for 100 epochs on an RTX 3050 laptop GPU. The dataset had 68 images, and these scores come from
+Fine-Tuned for 100 epochs on an RTX 3050 laptop GPU. The dataset had 68 images, and these scores come from
 a validation set of only 14 images (16 labels), so expect lower accuracy on new photos.
 
 ## Quick start (Windows, Python 3.12, NVIDIA GPU)
